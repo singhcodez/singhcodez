@@ -1,6 +1,6 @@
 # Hi, I'm Jasnoor Singh 👋
 
-**Lead Software Developer & Founder at [DilseGrow](https://dilsegrow.in)** · **CS Educator & Independent Researcher**
+**Lead Software Developer at [DilseGrow](https://dilsegrow.in)** · **CS Educator & Independent Researcher**
 
 I build offline-first Progressive Web Apps, AI vector-search systems, and interactive STEM simulation platforms from Amritsar, Punjab. With a B.Sc. in Computer Science from Guru Nanak Dev University and Google Certified Educator credentials (Level 1, Level 2 & Gemini), my work sits at the intersection of full-stack engineering, mathematics education, and computational math research.
 
