@@ -45,8 +45,6 @@ I build offline-first Progressive Web Apps, AI vector-search systems, and intera
 
 [![DilseGrow](https://img.shields.io/badge/DilseGrow-dilsegrow.in-%231E6FA8?style=for-the-badge&logo=googlechrome&logoColor=white)](https://dilsegrow.in)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/singhcodezz)
-[![YouTube - Singhcodez](https://img.shields.io/badge/YouTube-@singhcodez-%23FF0000.svg?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@singhcodez)
-[![YouTube - JassBuilds](https://img.shields.io/badge/YouTube-@jassbuilds-%23FF0000.svg?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@jassbuilds)
 
 ---
 
